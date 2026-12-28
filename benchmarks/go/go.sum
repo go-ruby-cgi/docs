@@ -1,2 +1,4 @@
 github.com/go-ruby-cgi/cgi v0.0.0-20260916091525-3d328d3ff447 h1:o6V4n2Td46cjbCwPN0pZnUVFfHbC648AnYtMQVU9O60=
 github.com/go-ruby-cgi/cgi v0.0.0-20260916091525-3d328d3ff447/go.mod h1:TAIxiFMAj68dWClzEmDY1vCSNFiPfupD3HRADRXrkZw=
+github.com/go-ruby-cgi/cgi v0.0.0-20261227111149-4149e660a7e3 h1:WHjocnYz4cJl7JVxqyw/nW9C+wfH42AxQYF6/o+Ie7k=
+github.com/go-ruby-cgi/cgi v0.0.0-20261227111149-4149e660a7e3/go.mod h1:xI23peZu4dyjiBbajk6nyCep86tWMQ9Ay8+PkNPfC8E=
